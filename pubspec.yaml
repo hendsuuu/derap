@@ -1,0 +1,37 @@
+name: derap
+description: "Derap, aplikasi pencatat olahraga dan kesehatan. Data contoh, tanpa server."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: false
+  assets:
+    - assets/fonts/SairaCondensed-OFL.txt
+    - assets/fonts/HankenGrotesk-OFL.txt
+  fonts:
+    - family: SairaCondensed
+      fonts:
+        - asset: assets/fonts/SairaCondensed-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/SairaCondensed-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/SairaCondensed-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/SairaCondensed-ExtraBold.ttf
+          weight: 800
+    - family: HankenGrotesk
+      fonts:
+        - asset: assets/fonts/HankenGrotesk.ttf

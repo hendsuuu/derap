@@ -1,0 +1,36 @@
+{
+    "name": "Derap",
+    "short_name": "Derap",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#D81E2C",
+    "theme_color": "#D81E2C",
+    "description": "Derap mencatat latihan, tidur, detak jantung, dan makan. Versi contoh dengan data dummy.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "lang": "id"
+}
