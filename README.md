@@ -4,9 +4,9 @@ Aplikasi pencatat olahraga dan kesehatan, dibuat dengan Flutter. Tiga jalur lint
 
 Semua angka adalah data contoh. Tidak ada server, akun, sensor, atau GPS sungguhan.
 
-[![Video singkat: layar pembuka, beranda, sesi lari, analitik, dan mode gelap](docs/preview/derap-preview.webp)](docs/preview/derap-preview.mp4)
+![Video singkat: layar pembuka, beranda, sesi lari, analitik, dan mode gelap](docs/preview/derap-preview.webp)
 
-Klik gambar untuk membuka video penuhnya.
+[Unduh video 1080p (MP4, 2 MB)](docs/preview/derap-preview.mp4?raw=true)
 
 | Beranda | Sesi latihan | Analitik | Tidur |
 | --- | --- | --- | --- |
